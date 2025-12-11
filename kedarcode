@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KEDAR BOOK — 24/7 Service</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --orange: #ff6a00;
+      --dark: #071022;
+      --muted: #f3f3f3;
+      --wh-green: #25D366;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(180deg,#0b1020 0%, #071022 100%);color:#fff;-webkit-font-smoothing:antialiased;}
+    a{color:inherit}
+    .container{max-width:1100px;margin:0 auto;padding:20px;}
+
+    /* NAV */
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
+    .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;}
+    .brand img{height:56px;width:56px;border-radius:8px;object-fit:contain;background:var(--dark);padding:6px;box-shadow:0 6px 18px rgba(255,106,0,0.12);}
+    .brand h1{font-size:20px;letter-spacing:1px;margin:0;color:var(--orange)}
+    .contact{display:flex;gap:10px;align-items:center}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:20px;background:linear-gradient(180deg, rgba(255,106,0,0.04), rgba(0,0,0,0.36));border-radius:16px;padding:26px;align-items:center;overflow:hidden;}
+    .left{padding:6px 12px}
+    .headline{font-size:36px;color:var(--orange);font-weight:700;margin:6px 0 12px;}
+    .tagline{font-size:16px;color:#fff;opacity:0.95;margin-bottom:16px}
+    .features{list-style:none;padding:0;margin:0 0 18px}
+    .features li{margin:8px 0;padding-left:18px;position:relative}
+    .features li:before{content:'✔';position:absolute;left:0;color:var(--orange);font-weight:700}
+
+    .ctas{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:600;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,0.2)}
+    .btn.primary{background:var(--orange);color:#071017}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.08);color:#fff}
+    .btn.wh{background:var(--wh-green);color:#fff}
+
+    /* Right panel uses the poster as background */
+    .right-panel{height:360px;border-radius:12px;background-image:url('poster.jpg');background-size:cover;background-position:center;display:flex;align-items:flex-end;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,0.45);padding:18px}
+    .right-card{width:92%;background:linear-gradient(180deg, rgba(0,0,0,0.22), rgba(0,0,0,0.45));backdrop-filter: blur(6px);padding:16px;border-radius:12px;text-align:center}
+    .right-card h2{margin:0;font-size:20px;color:var(--orange)}
+    .right-card p{margin:6px 0 0;font-size:14px;color:#fff;opacity:0.95}
+
+    /* Footer */
+    footer{margin-top:20px;text-align:center;color:rgba(255,255,255,0.6);font-size:13px;padding-bottom:18px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr; padding:20px}
+      .right-panel{height:260px}
+      .brand img{height:48px;width:48px}
+      .headline{font-size:28px}
+    }
+    @media (max-width:420px){
+      .headline{font-size:22px}
+      .nav{padding:8px 0}
+      .right-panel{height:220px}
+      .brand h1{font-size:16px}
+      .ctas{flex-direction:column;align-items:stretch}
+      .contact{display:none} /* simplify header on tiny screens */
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="#">
+        <!-- Replace with your actual logo filename if different -->
+        <img src="logo.png" alt="KEDAR BOOK logo">
+        <h1>KEDAR BOOK</h1>
+      </a>
+
+      <div class="contact">
+        <!-- Call support -->
+        <a class="btn ghost" href="tel:+919512437659">Call: +91 9512437659</a>
+
+        <!-- WhatsApp quick links (two numbers) -->
+        <a class="btn wh" href="https://wa.me/9174003604" target="_blank" rel="noopener">WhatsApp 1</a>
+        <a class="btn wh" href="https://wa.me/919238739774" target="_blank" rel="noopener">WhatsApp 2</a>
+      </div>
+    </nav>
+
+    <main class="hero" role="main">
+      <section class="left">
+        <h2 class="headline">Fast • Trusted • 24×7 Service</h2>
+        <p class="tagline">KEDAR BOOK — Professional assistance and instant support. Get an ID, join us, or chat on WhatsApp now.</p>
+
+        <ul class="features">
+          <li>24×7 Service Available</li>
+          <li>Quick Call Support</li>
+          <li>Get ID & Join Us Instantly</li>
+          <li>Trusted Professionals</li>
+        </ul>
+
+        <div class="ctas">
+          <a class="btn primary" id="getid" href="#getid">Get ID</a>
+          <a class="btn ghost" href="#join">Join Us</a>
+          <a class="btn ghost" href="tel:+919512437659">Call Support</a>
+
+          <!-- WhatsApp CTAs duplicated for convenience -->
+          <a class="btn wh" href="https://wa.me/9174003604" target="_blank" rel="noopener">WhatsApp +91 74003604</a>
+          <a class="btn wh" href="https://wa.me/919238739774" target="_blank" rel="noopener">WhatsApp +91 9238739774</a>
+        </div>
+      </section>
+
+      <aside class="right-panel" aria-hidden="true">
+        <div class="right-card">
+          <h2>Welcome to KEDAR BOOK</h2>
+          <p>Instant bookings, 24×7 support — click WhatsApp to start a conversation now.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © KEDAR BOOK — All Rights Reserved • Contact: +91 9512437659
+    </footer>
+  </div>
+</body>
+</html>
